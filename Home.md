@@ -31,7 +31,7 @@ Ohjelmointikielet ja työkalut:
 
 HTML ja CSS: Käytetään peliruudukon ja käyttöliittymän rakentamiseen.
 
-JavaScript: Pelilogiikka, kuten miinojen sijoittaminen, klikkaustoiminnot, pisteiden laskenta ja pelin tilan hallinta.
+JavaScript: Pelilogiikka, kuten miinojen sijoittaminen ja klikkaustoiminnot.
 
 Node.js ja Express: Backend-logiikka, joka käsittelee pelaajan nimen, pisteiden tallennuksen ja pelin tilan hallinnan.
 

@@ -45,7 +45,7 @@ Miinat: Satunnainen miinojen sijoittelu toimii.
 
 Klikkaustoiminto: Käyttäjä voi klikata ruutuja avatakseen ne.
 
-Game Over: Jos miina löytyy, peli päättyy, kaikki miinat paljastetaan ja pisteiden lasku pysähtyy.
+Game Over: Jos miina löytyy, peli päättyy
 
 Ruutujen ympäristön miinojen laskenta: Näyttää, kuinka monta miinaa on viereisissä ruuduissa.
 
@@ -56,6 +56,8 @@ Voittomekanismi: Peli ei vielä tarkista, onko kaikki turvalliset ruudut avattu.
 Käyttöliittymän tyylittely: Ulkoasu vaatii vielä tyylittelyä.
 
 Pisteiden laskenta: Pisteitä kertyy jokaisesta avatuista turvallisesta ruudusta, pisteet näkyvät käyttöliittymässä ruudukon yläpuolella.
+
+Pelin päättyessä: Paljastetaan kaikki miinat paljastetaan ja pisteiden lasku pysähtyy.
 
 ### 5. Seuraavat Askeleet
 

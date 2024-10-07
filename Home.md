@@ -59,11 +59,9 @@ Voittomekanismi: Peli ei vielä tarkista, onko kaikki turvalliset ruudut avattu.
 
 Käyttöliittymän tyylittely: Ulkoasu vaatii vielä tyylittelyä.
 
-Pisteiden laskenta: Pisteitä kertyy jokaisesta avatuista turvallisesta ruudusta, pisteet näkyvät käyttöliittymässä ruudukon yläpuolella.
-
 Pelaajan nimen syöttäminen: Pelaaja syöttää nimensä ennen pelin alkua. 
 
-Pisteiden laskenta ja tallennus backendissä: Käyttäjä saa pisteitä jokaisesta turvallisesta avauksesta, ja pisteet tallennetaan palvelimelle sille nimelle, jonka käyttäjä syötti.
+Pisteiden laskenta ja tallennus backendissä: Käyttäjä saa pisteitä jokaisesta turvallisesta avauksesta, ja pisteet tallennetaan palvelimelle sille nimelle, jonka käyttäjä syötti. Pisteet näkyvät käyttöliittymässä ruudukon yläpuolell
 
 Pelin päättyessä: Paljastetaan kaikki miinat paljastetaan ja pisteiden lasku pysähtyy.
 
@@ -71,17 +69,11 @@ Pelin päättyessä: Paljastetaan kaikki miinat paljastetaan ja pisteiden lasku 
 
 Tavoitteet:
 
-Voittomekanismin toteutus:
+Pisteiden laskentamekanismi ja pelaajan nimi:
 
-Onko kaikki turvalliset ruudut avattuja.
-
-Ilmoittaa pelaajalle voitosta.
-
-Lisätään käyttöliittymään viesti voitosta.
-
-
-Pisteiden laskentamekanismin:
+Pelaaja syöttää nimensä ennen pelin alkua. 
 
 Backend-logiikka, joka tallentaa pelaajien nimet ja heidän pisteensä SQLite-tietokantaan pelin päätyttyä.
 Mahdollisuus hakea ja näyttää parhaat pisteet.
+
 

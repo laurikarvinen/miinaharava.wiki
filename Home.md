@@ -33,7 +33,7 @@ HTML ja CSS: Käytetään peliruudukon ja käyttöliittymän rakentamiseen.
 
 JavaScript: Pelilogiikka, kuten miinojen sijoittaminen ja klikkaustoiminnot.
 
-Node.js ja Express: Backend-logiikka, joka käsittelee pelaajan nimen, pisteiden tallennuksen ja pelin tilan hallinnan.
+Node.js ja Express: Backend-logiikka, joka käsittelee pelaajan nimen ja pisteiden tallennuksen.
 
 SQlite: Käytetään tallentamaan pelaajan nimi ja siihen liittyvät pistetiedot.
 

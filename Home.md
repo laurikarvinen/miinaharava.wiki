@@ -67,7 +67,8 @@ Pisteiden laskenta ja tallennus backendissä: Käyttäjä saa pisteitä jokaises
 
 Pelin päättyessä: Paljastetaan kaikki miinat paljastetaan ja pisteiden lasku pysähtyy.
 
-6. Sprint 3: Tulevat Tehtävät
+### 6. Sprint 3: Tulevat Tehtävät
+
 Tavoitteet:
 
 Viimeistellä pelin logiikka ja ominaisuudet.

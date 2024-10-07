@@ -71,8 +71,6 @@ Pelin päättyessä: Paljastetaan kaikki miinat paljastetaan ja pisteiden lasku 
 
 Tavoitteet:
 
-Viimeistellä pelin logiikka ja ominaisuudet.
-
 Voittomekanismin toteutus:
 
 Onko kaikki turvalliset ruudut avattuja.
@@ -80,6 +78,7 @@ Onko kaikki turvalliset ruudut avattuja.
 Ilmoittaa pelaajalle voitosta.
 
 Lisätään käyttöliittymään viesti voitosta.
+
 
 Pisteiden laskentamekanismin:
 

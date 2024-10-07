@@ -35,7 +35,7 @@ JavaScript: Pelilogiikka, kuten miinojen sijoittaminen ja klikkaustoiminnot.
 
 Node.js ja Express: Backend-logiikka, joka käsittelee pelaajan nimen, pisteiden tallennuksen ja pelin tilan hallinnan.
 
-MongoDB: Käytetään tallentamaan pelaajan nimi ja siihen liittyvät pistetiedot.
+SQlite: Käytetään tallentamaan pelaajan nimi ja siihen liittyvät pistetiedot.
 
 ### 4. Ominaisuudet
 
@@ -67,11 +67,3 @@ Pisteiden laskenta ja tallennus backendissä: Käyttäjä saa pisteitä jokaises
 
 Pelin päättyessä: Paljastetaan kaikki miinat paljastetaan ja pisteiden lasku pysähtyy.
 
-
-### 6. Tiimityö ja Organisointi
-
-Tiimityö: Olemme käyttäneet Scrum-työskentelymallia:
-
-Jokaisella sprintillä on selkeät tavoitteet.
-
-Viestintä ja dokumentaatio: Tiimipalaverit Teamsissa ja dokumentaatio Teamsissa.

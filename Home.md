@@ -7,8 +7,6 @@ Tavoite: Luoda klassinen miinaharava-peli, jossa käyttäjä voi avata ruutuja j
 
 ### Sprint 1: Kick-Off ja Suunnittelu
 
-Tavoitteet saavutettu:
-
 Teknisen pinon valinta: Frontend: HTML, CSS, JavaScript. Backend: Node.js ja Express.
 
 Git-repositorion luonti ja versionhallinnan käyttöönotto.

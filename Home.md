@@ -51,7 +51,9 @@ Game Over: Jos miina löytyy, peli päättyy
 
 Ruutujen ympäristön miinojen laskenta: Näyttää, kuinka monta miinaa on viereisissä ruuduissa.
 
-Keskeneräiset ominaisuudet:
+
+### 5. Keskeneräiset ominaisuudet
+
 
 Voittomekanismi: Peli ei vielä tarkista, onko kaikki turvalliset ruudut avattu.
 
@@ -65,18 +67,8 @@ Pisteiden laskenta ja tallennus backendissä: Käyttäjä saa pisteitä jokaises
 
 Pelin päättyessä: Paljastetaan kaikki miinat paljastetaan ja pisteiden lasku pysähtyy.
 
-### 5. Seuraavat Askeleet
 
-Voittomekanismi: Toteutetaan logiikka, joka tarkistaa, onko kaikki turvalliset ruudut avattu ja määrittää voittotilanteen.
-
-Pelaajan nimen syöttäminen: Lisätään ominaisuus, että pelaaja voi syöttää nimensä
-
-Pisteiden laskenta: Viimeistellään pisteiden laskentamekanismi ja lisätään käyttöliittymässä näkyvä pistelaskuri.
-
-Käyttöliittymän viimeistely: Parannetaan visuaalinen ulkoasu ja pelin selkeyttä.
-
-
-### 7. Tiimityö ja Organisointi
+### 6. Tiimityö ja Organisointi
 
 Tiimityö: Olemme käyttäneet Scrum-työskentelymallia:
 

@@ -15,9 +15,9 @@ Määritetty Definition of Done: Ominaisuus katsotaan valmiiksi, kun se toimii p
 Saavutetut toiminnallisuudet:
 Peliruudukko luotu: Generoitu 10x10 ruudukko käyttäen HTML:ää ja CSS:ää.
 
-Klikkaustoiminnot toteutettu: Käyttäjä voi klikata ruutuja, ja ne paljastuvat.
+Klikkaustoiminnot toteutettu: Käyttäjä voi klikata ruutuja ja ne paljastuvat.
 
-Miinojen satunnainen sijoittelu: Miinat sijoitetaan satunnaisiin ruutuihin, ja pelin logiikka huomioi miinat pelin aikana.
+Miinojen satunnainen sijoittelu: Miinat sijoitetaan satunnaisiin ruutuihin ja pelin logiikka huomioi miinat pelin aikana.
 
 Game Over -toiminto: Jos käyttäjä osuu miinaan, peli päättyy ja kaikki miinat paljastetaan.
 

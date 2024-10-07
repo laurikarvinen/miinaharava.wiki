@@ -1,10 +1,15 @@
 # ### Miinaharava
 ## ### 1. Projektin Yleiskatsaus ja Tavoitteet
+
 Tavoite: Luoda klassinen miinaharava-peli, jossa käyttäjä voi avata ruutuja ja väistää miinoja. Tavoitteena on kehittää peli, joka toimii selaimessa.
+
 ## ### 2. Sprinttien tulokset ja edistys
+
 ### Sprint 1: Kick-Off ja Suunnittelu
+
 Tavoitteet saavutettu:
-Teknisen pinon valinta: HTML, CSS, ja JavaScript.
+
+Teknisen pinon valinta: Frontend: HTML, CSS, JavaScript. Backend: Node.js ja Express.
 
 Git-repositorion luonti ja versionhallinnan käyttöönotto.
 
@@ -13,6 +18,7 @@ Määritetty Definition of Done: Ominaisuus katsotaan valmiiksi, kun se toimii p
 ### Sprint 2: Suunnittelu ja Implementointi
 
 Saavutetut toiminnallisuudet:
+
 Peliruudukko luotu: Generoitu 10x10 ruudukko käyttäen HTML:ää ja CSS:ää.
 
 Klikkaustoiminnot toteutettu: Käyttäjä voi klikata ruutuja ja ne paljastuvat.
@@ -29,11 +35,9 @@ HTML ja CSS: Käytetään peliruudukon ja käyttöliittymän rakentamiseen.
 
 JavaScript: Pelilogiikka, kuten miinojen sijoittaminen, klikkaustoiminnot, pisteiden laskenta ja pelin tilan hallinta.
 
-Git: Versionhallinta.
+Node.js ja Express: Backend-logiikka, joka käsittelee pelaajan nimen, pisteiden tallennuksen ja pelin tilan hallinnan.
 
-DevOps-käytännöt:
-
-GitHub repository: Kaikki koodi on tallennettu ja versionhallittu GitHubissa.
+MongoDB: Käytetään tallentamaan pelaajan nimi ja siihen liittyvät pistetiedot.
 
 ### 4. Ominaisuudet
 
@@ -57,15 +61,22 @@ Käyttöliittymän tyylittely: Ulkoasu vaatii vielä tyylittelyä.
 
 Pisteiden laskenta: Pisteitä kertyy jokaisesta avatuista turvallisesta ruudusta, pisteet näkyvät käyttöliittymässä ruudukon yläpuolella.
 
+Pelaajan nimen syöttäminen: Pelaaja syöttää nimensä ennen pelin alkua. Nimi tallennetaan backendissä ja pisteet sidotaan tähän nimeen.
+
+Pisteiden laskenta ja tallennus backendissä: Käyttäjä saa pisteitä jokaisesta turvallisesta avauksesta, ja pisteet tallennetaan palvelimelle sille nimelle, jonka käyttäjä syötti.
+
 Pelin päättyessä: Paljastetaan kaikki miinat paljastetaan ja pisteiden lasku pysähtyy.
 
 ### 5. Seuraavat Askeleet
 
 Voittomekanismi: Toteutetaan logiikka, joka tarkistaa, onko kaikki turvalliset ruudut avattu ja määrittää voittotilanteen.
 
+Pelaajan nimen syöttäminen: Lisätään ominaisuus, että pelaaja voi syöttää nimensä
+
 Pisteiden laskenta: Viimeistellään pisteiden laskentamekanismi ja lisätään käyttöliittymässä näkyvä pistelaskuri.
 
 Käyttöliittymän viimeistely: Parannetaan visuaalinen ulkoasu ja pelin selkeyttä.
+
 
 ### 7. Tiimityö ja Organisointi
 

@@ -1,4 +1,4 @@
-# ### Miinaharava
+# Miinaharava
 ### 1. Tavoitteet
 
 Tavoite: Luoda klassinen miinaharava-peli, jossa käyttäjä voi avata ruutuja ja väistää miinoja. Tavoitteena on kehittää peli, joka toimii selaimessa.

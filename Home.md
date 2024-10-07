@@ -3,10 +3,13 @@
 Tavoite: Luoda klassinen miinaharava-peli, jossa käyttäjä voi avata ruutuja ja väistää miinoja. Tavoitteena on kehittää peli, joka toimii selaimessa.
 ## ### 2. Sprinttien tulokset ja edistys
 ### Sprint 1: Kick-Off ja Suunnittelu
-### Tavoitteet saavutettu:
+Tavoitteet saavutettu:
 Teknisen pinon valinta: HTML, CSS, ja JavaScript.
+
 Git-repositorion luonti ja versionhallinnan käyttöönotto.
+
 Määritetty Definition of Done: Ominaisuus katsotaan valmiiksi, kun se toimii paikallisessa ympäristössä, on testattu ja koodi on dokumentoitu Gitissä.
+
 Sprint 2: Suunnittelu ja Implementointi
 Saavutetut toiminnallisuudet:
 Peliruudukko luotu: Generoitu 10x10 ruudukko käyttäen HTML:ää ja CSS:ää.

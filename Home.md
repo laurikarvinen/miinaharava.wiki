@@ -23,7 +23,7 @@ Klikkaustoiminnot toteutettu: Käyttäjä voi klikata ruutuja ja ne paljastuvat.
 
 Miinojen satunnainen sijoittelu: Miinat sijoitetaan satunnaisiin ruutuihin ja pelin logiikka huomioi miinat pelin aikana.
 
-Game Over -toiminto: Jos käyttäjä osuu miinaan, peli päättyy ja kaikki miinat paljastetaan.
+Game Over -toiminto: Jos käyttäjä osuu miinaan, peli päättyy.
 
 ### 3. Käytetty Tekninen Pino
 

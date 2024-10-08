@@ -65,15 +65,5 @@ Pisteiden laskenta ja tallennus backendissä: Käyttäjä saa pisteitä jokaises
 
 Pelin päättyessä: Paljastetaan kaikki miinat paljastetaan ja pisteiden lasku pysähtyy.
 
-### 6. Sprint 3: Tulevat Tehtävät
-
-Tavoitteet:
-
-Pisteiden laskentamekanismi ja pelaajan nimi:
-
-Pelaaja syöttää nimensä ennen pelin alkua. 
-
-Backend-logiikka, joka tallentaa pelaajien nimet ja heidän pisteensä SQLite-tietokantaan pelin päätyttyä.
-Mahdollisuus hakea ja näyttää parhaat pisteet.
 
 

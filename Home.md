@@ -61,7 +61,7 @@ Käyttöliittymän tyylittely: Ulkoasu vaatii vielä tyylittelyä.
 
 Pelaajan nimen syöttäminen: Pelaaja syöttää nimensä ennen pelin alkua. 
 
-Pisteiden laskenta ja tallennus backendissä: Käyttäjä saa pisteitä jokaisesta turvallisesta avauksesta, ja pisteet tallennetaan palvelimelle sille nimelle, jonka käyttäjä syötti. Pisteet näkyvät käyttöliittymässä ruudukon yläpuolell
+Pisteiden laskenta ja tallennus backendissä: Käyttäjä saa pisteitä jokaisesta avauksesta, ja pisteet tallennetaan palvelimelle sille nimelle, jonka käyttäjä syötti. Pisteet näkyvät käyttöliittymässä ruudukon yläpuolell
 
 Pelin päättyessä: Paljastetaan kaikki miinat paljastetaan ja pisteiden lasku pysähtyy.
 

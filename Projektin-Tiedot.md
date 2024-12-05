@@ -1,4 +1,4 @@
-# Projektin Tiedot
+### # Projektin Tiedot
 Projektin Nimi: Miinaharava
 Projektin Kuvaus: Miinaharava on klassinen peli, jossa tavoitteena on avata ruutuja ilman, että osuu miinaan. Peli tarjoaa käyttäjille mahdollisuuden valita peliruudukon koon ja kilpailla korkeimmista pisteistä.
 Tiimin Jäsenet:
